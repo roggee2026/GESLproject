@@ -132,6 +132,7 @@ const App: React.FC = () => {
           messages={messages} 
           onSendMessage={handleSendMessage} 
           isLoading={isLoading} 
+          config={config}
         />
       </main>
     </div>

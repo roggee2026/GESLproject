@@ -1,5 +1,5 @@
-
 {
-  "name": "ProductWise Chatbot",
-  "description": "A professional chatbot interface designed to represent your specific program and product. Easily configure your product details and use Gemini-3-Flash to provide instant, accurate support to your users."
+  "name": "GESL Group 8 Project Chatbot",
+  "description": "A professional chatbot interface designed to provided information on our GESL Group 8 Project. Chat with me to find out more.",
+  "requestFramePermissions": []
 }

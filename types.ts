@@ -16,9 +16,9 @@ export interface ProductConfig {
 }
 
 export const DEFAULT_CONFIG: ProductConfig = {
-  productName: "EcoSphere Smart Hub",
-  productDescription: "An all-in-one home automation controller that focuses on energy efficiency and privacy. It connects with all Zigbee and Matter devices locally.",
-  programName: "Early Adopter Program",
-  programDetails: "Participants get the hardware at 50% discount, lifetime free cloud backup, and direct access to the engineering team for feedback.",
+  productName: "GESL Group 8 Project",
+  productDescription: "Welcome to GESL Group 8 Project Chatbot. Please ask me anything and I will be happy to assist.",
+  programName: "General Information",
+  programDetails: "This project is part of the Group Educational Service Learning (GESL) curriculum. We aim to address specific community needs through collaborative effort and sustainable impact.",
   tone: 'friendly'
 };
